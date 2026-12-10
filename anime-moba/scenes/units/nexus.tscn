@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/nexus.gd" id="1"]
+
+[node name="Nexus" type="Node2D"]
+script = ExtResource("1")
+max_hp = 2800.0
+attack_damage = 0.0
+attack_range = 0.0
+radius = 60.0

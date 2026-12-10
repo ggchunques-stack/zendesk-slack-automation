@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/units/hero.gd" id="1"]
+
+[node name="Hero" type="Node2D"]
+z_index = 1
+script = ExtResource("1")
+radius = 22.0
+xp_bounty = 150
+gold_bounty = 200
