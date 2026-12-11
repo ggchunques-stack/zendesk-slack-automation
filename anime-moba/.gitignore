@@ -1,9 +1,0 @@
-# Godot 4 editor cache and imported assets
-.godot/
-*.translation
-
-# Android / export output
-android/
-*.apk
-*.aab
-*.keystore
